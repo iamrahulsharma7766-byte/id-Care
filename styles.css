@@ -16,7 +16,8 @@ body {
 /* Top Header */
 
 .topbar {
-    background: linear-gradient(90deg, #7b1e2b 0%, #8f2c3c 50%, #7b1e2b 100%);
+    /* background: linear-gradient(90deg, #7b1e2b 0%, #8f2c3c 50%, #7b1e2b 100%); */
+    background: #df8896;
     color: #fff;
     font-size: 14px;
 }
